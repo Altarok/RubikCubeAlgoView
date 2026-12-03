@@ -29,7 +29,7 @@
     "@vitest/coverage-v8": "^4.1.12",
     "esbuild": "^0.28.1",
     "eslint": "^10.4.0",
-    "eslint-plugin-obsidianmd": "^0.4.1",
+    "eslint-plugin-obsidianmd": "^0.6.0",
     "jiti": "2.7.0",
     "obsidian": "1.13.1",
     "sort-package-json": "^4.0.0",
